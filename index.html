@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Veille Montres</title>
+  <meta name="description" content="Veille et scoring de bonnes affaires horlogères (Vinted + Leboncoin)">
+  <meta name="theme-color" content="#14171c">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <!-- iOS -->
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Montres">
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <main id="app"><p class="empty">Chargement…</p></main>
+  <nav class="tabbar">
+    <a href="#/" data-tab="list"><span>☰</span>Annonces</a>
+    <a href="#/add" data-tab="add" class="plus"><span>＋</span>Ajouter</a>
+    <a href="#/settings" data-tab="settings"><span>⚙︎</span>Paramètres</a>
+  </nav>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
